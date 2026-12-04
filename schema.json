@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "STEMBench task",
+  "type": "object",
+  "required": ["task_id", "domain", "prompt", "expected", "tolerances"],
+  "properties": {
+    "task_id": {"type": "string"},
+    "domain": {"type": "string"},
+    "prompt": {"type": "string"},
+    "expected": {"type": "object"},
+    "tolerances": {"type": "object"}
+  }
+}

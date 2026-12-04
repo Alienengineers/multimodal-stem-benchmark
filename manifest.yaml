@@ -1,0 +1,3 @@
+benchmark: STEMBench
+version: 1.0.0
+tasks: [voltage_divider, second_order_system, fft_peak]
