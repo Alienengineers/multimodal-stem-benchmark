@@ -1,0 +1,7 @@
+task_id: fft_peak
+domain: signal_processing
+prompt: >
+  A uniformly sampled record contains a dominant sinusoidal component at 50 Hz.
+  Identify the dominant frequency, assuming adequate sampling and record length.
+expected: {dominant_frequency: 50.0}
+tolerances: {dominant_frequency: 1.0}
