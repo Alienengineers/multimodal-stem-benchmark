@@ -1,0 +1,5 @@
+{
+  "task_id": "voltage_divider",
+  "answer": {"v_out": 6.0},
+  "reasoning": "For an unloaded series divider, Vout = Vin*R2/(R1+R2) = 12*1000/2000 = 6 V."
+}
