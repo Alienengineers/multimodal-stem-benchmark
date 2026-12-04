@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "multimodal-stem-benchmark"
+version = "1.0.0"
+description = "Deterministic engineering reasoning benchmark toolkit"
+requires-python = ">=3.10"
+dependencies = ["PyYAML>=6.0", "sympy>=1.12", "numpy>=1.26", "matplotlib>=3.8"]
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "ruff>=0.5"]
+[project.scripts]
+stembench = "stembench.cli:main"
+[tool.setuptools.packages.find]
+where = ["src"]
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+[tool.ruff]
+line-length = 100

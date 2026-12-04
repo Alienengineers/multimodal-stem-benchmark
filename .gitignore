@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.py[cod]
+benchmark/results/*
+!benchmark/results/.gitkeep
+diagrams/generated/*.pdf
+diagrams/generated/*.aux
+diagrams/generated/*.log
