@@ -1,0 +1,12 @@
+task_id: voltage_divider
+domain: circuits
+prompt: >
+  An ideal 12 V DC source drives two series resistors R1=1 kOhm and R2=1 kOhm.
+  Find the unloaded voltage across R2. Assume ideal components.
+expected: {v_out: 6.0}
+tolerances: {v_out: 0.01}
+rubric:
+  physical_model: {weight: 0.25, description: Correct voltage-divider model}
+  derivation: {weight: 0.25, description: Equation and substitution are coherent}
+  numerical_accuracy: {weight: 0.35, description: Output voltage is correct}
+  units_and_assumptions: {weight: 0.15, description: Volts and ideal unloaded assumption}
