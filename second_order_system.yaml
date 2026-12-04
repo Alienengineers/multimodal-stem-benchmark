@@ -1,0 +1,7 @@
+task_id: second_order_system
+domain: control_systems
+prompt: >
+  A standard underdamped second-order system has natural frequency 10 rad/s
+  and damping ratio 0.5. Calculate damped natural frequency in rad/s.
+expected: {wd: 8.660254}
+tolerances: {wd: 0.001}
